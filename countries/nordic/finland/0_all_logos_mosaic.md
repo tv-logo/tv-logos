@@ -1,18 +1,19 @@
 # Finland 🇫🇮
 
-| ![bbc-nordic] | ![deed] | ![elisa-viihde] | ![frii] | ![hero] | ![irr-tv] |
+| ![bbc-nordic] | ![deed] | ![elisa-viihde] | ![frii] | ![happy-holidays] | ![hero] |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| ![jim] | ![kutonen] | ![liiga] | ![liv] | ![mt] | ![mtv-aitio] |
-| ![mtv-ava] | ![mtv] | ![mtv-juniori] | ![mtv-katsomo] | ![mtv-liiga-1] | ![mtv-liiga-2] |
-| ![mtv-liiga-3] | ![mtv-liiga-4] | ![mtv-liiga-5] | ![mtv-liiga-6] | ![mtv-liiga-7] | ![mtv-liiga-uhd] |
-| ![mtv-max] | ![mtv-sub] | ![mtv-urheilu-1] | ![mtv-urheilu-2] | ![mtv-urheilu-3] | ![mtv-viihde] |
-| ![mtv3] | ![nelonen] | ![one-way-tv] | ![onni-tv] | ![sf-kanalen] | ![sky-showtime-1] |
-| ![sky-showtime-2] | ![star-channel] | ![tapahtuma-tv-eveo] | ![tv5] | ![tv7] | ![v-film-action] |
-| ![v-film-action-hd] | ![v-film-family] | ![v-film-family-hd] | ![v-film-hits] | ![v-film-hits-hd] | ![v-film-premiere] |
-| ![v-film-premiere-hd] | ![v-sport-1] | ![v-sport] | ![v-sport-football] | ![v-sport-golf] | ![v-sport-live-1] |
-| ![v-sport-live-2] | ![v-sport-live-3] | ![v-sport-live-4] | ![v-sport-live-5] | ![v-sport-premium] | ![v-sport-vinter] |
-| ![viaplay-1-urheilu] | ![viaplay-2-urheilu] | ![viaplay-3-urheilu] | ![viasat-explore] | ![viasat-history] | ![viasat-nature] |
-| ![yle-teema-fem] | ![yle-tv1] | ![yle-tv2] | ![space] | ![space] | ![space] |
+| ![info] | ![irr-tv] | ![jim] | ![jouluradio] | ![julradion] | ![kauneimmat-joululaulut] |
+| ![klassinen-joulu] | ![kutonen] | ![lasten-jouluradio] | ![liiga] | ![liv] | ![mt] |
+| ![mtv-aitio] | ![mtv-ava] | ![mtv] | ![mtv-juniori] | ![mtv-katsomo] | ![mtv-liiga-1] |
+| ![mtv-liiga-2] | ![mtv-liiga-3] | ![mtv-liiga-4] | ![mtv-liiga-5] | ![mtv-liiga-6] | ![mtv-liiga-7] |
+| ![mtv-liiga-uhd] | ![mtv-max] | ![mtv-sub] | ![mtv-urheilu-1] | ![mtv-urheilu-2] | ![mtv-urheilu-3] |
+| ![mtv-viihde] | ![mtv3] | ![nelonen] | ![one-way-tv] | ![onni-tv] | ![popjoulu] |
+| ![rouhea-joulu] | ![sf-kanalen] | ![sky-showtime-1] | ![sky-showtime-2] | ![star-channel] | ![tapahtuma-tv-eveo] |
+| ![tv5] | ![tv7] | ![v-film-action] | ![v-film-action-hd] | ![v-film-family] | ![v-film-family-hd] |
+| ![v-film-hits] | ![v-film-hits-hd] | ![v-film-premiere] | ![v-film-premiere-hd] | ![v-sport-1] | ![v-sport] |
+| ![v-sport-football] | ![v-sport-golf] | ![v-sport-live-1] | ![v-sport-live-2] | ![v-sport-live-3] | ![v-sport-live-4] |
+| ![v-sport-live-5] | ![v-sport-premium] | ![v-sport-vinter] | ![viaplay-1-urheilu] | ![viaplay-2-urheilu] | ![viaplay-3-urheilu] |
+| ![viasat-explore] | ![viasat-history] | ![viasat-nature] | ![yle-teema-fem] | ![yle-tv1] | ![yle-tv2] |
 | ![space] | ![space] | ![space] | ![space] | ![space] | ![space] |
 
 
@@ -20,10 +21,17 @@
 [deed]:deed-fi.png
 [elisa-viihde]:elisa-viihde-fi.png
 [frii]:frii-fi.png
+[happy-holidays]:happy-holidays-fi.png
 [hero]:hero-fi.png
+[info]:info-fi.png
 [irr-tv]:irr-tv-fi.png
 [jim]:jim-fi.png
+[jouluradio]:jouluradio-fi.png
+[julradion]:julradion-fi.png
+[kauneimmat-joululaulut]:kauneimmat-joululaulut-fi.png
+[klassinen-joulu]:klassinen-joulu-fi.png
 [kutonen]:kutonen-fi.png
+[lasten-jouluradio]:lasten-jouluradio-fi.png
 [liiga]:liiga-fi.png
 [liv]:liv-fi.png
 [mt]:mt-fi.png
@@ -50,6 +58,8 @@
 [nelonen]:nelonen-fi.png
 [one-way-tv]:one-way-tv-fi.png
 [onni-tv]:onni-tv-fi.png
+[popjoulu]:popjoulu-fi.png
+[rouhea-joulu]:rouhea-joulu-fi.png
 [sf-kanalen]:sf-kanalen-fi.png
 [sky-showtime-1]:sky-showtime-1-fi.png
 [sky-showtime-2]:sky-showtime-2-fi.png
